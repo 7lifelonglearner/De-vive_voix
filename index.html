@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>De vive voix</title>
+<meta name="description" content="Tes livres, PDF et documents lus à voix haute, sans limite d’heures.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a121c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="De vive voix">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preload" href="polices/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="biblio">
+  <header class="scene">
+    <h1 id="titre" aria-label="De vive voix"><span>De</span> <span>vive</span> <span>voix</span></h1>
+    <p>Donne un livre, un PDF ou un document. Il te le lit, aussi longtemps que tu veux.</p>
+    <div class="actes">
+      <button class="fort" id="ouvrir">Ouvrir un fichier</button>
+      <button class="calme" id="coller">Coller un texte</button>
+    </div>
+    <small>PDF, EPUB, Word, texte ou page web.<span class="souris"> Tu peux aussi le glisser ici.</span></small>
+    <input type="file" id="fichier" hidden multiple accept=".pdf,.epub,.docx,.txt,.md,.html,.htm,application/pdf,application/epub+zip,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/html">
+  </header>
+  <section id="etagere" aria-label="Tes livres"></section>
+  <footer id="pied"></footer>
+</main>
+
+<main id="lecture" hidden>
+  <header class="barre">
+    <button class="rond" id="retour" aria-label="Retour aux livres"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="ou"><b id="ouLivre"></b><span id="ouChap"></span></button>
+    <button class="rond" id="reglages" aria-label="Réglages d’affichage et de langue"><span aria-hidden="true">Aa</span></button>
+  </header>
+  <article id="page" tabindex="-1"></article>
+  <button id="revenir" hidden>Revenir à la lecture</button>
+  <footer class="lecteur">
+    <div class="ruban"><canvas id="ruban" aria-hidden="true"></canvas><input type="range" id="curseur" min="0" max="0" value="0" aria-label="Position dans le chapitre"></div>
+    <div class="temps"><span id="passe">0:00</span><span id="etat" role="status"></span><span id="reste">0:00</span></div>
+    <div class="touches">
+      <button id="bVoix" class="plat"><small>Voix</small><b id="nVoix">M5</b></button>
+      <button id="bVite" class="plat"><small>Vitesse</small><b id="nVite">1×</b></button>
+      <button id="avant" class="rond" aria-label="Phrase précédente"><svg viewBox="0 0 24 24"><path d="M18 6l-8 6 8 6zM7 6v12"/></svg></button>
+      <button id="jouer" aria-label="Lire"><svg viewBox="0 0 24 24" class="p"><path d="M8 5l11 7-11 7z"/></svg><svg viewBox="0 0 24 24" class="s"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+      <button id="apres" class="rond" aria-label="Phrase suivante"><svg viewBox="0 0 24 24"><path d="M6 6l8 6-8 6zM17 6v12"/></svg></button>
+      <button id="bNuit" class="plat"><small>Veille</small><b id="nNuit">Non</b></button>
+      <button id="bPrep" class="plat"><small>Emporter</small><b id="nPrep">MP3</b></button>
+    </div>
+  </footer>
+</main>
+
+<dialog id="feuille"><div class="tete"><h2 id="fTitre"></h2><button class="rond" id="fFermer" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="fCorps"></div></dialog>
+<div id="depot" hidden><p>Lâche, je m’en occupe.</p></div>
+<div id="avis" role="status" hidden></div>
+<audio id="son" preload="auto" playsinline></audio>
+<script type="module" src="app.js"></script>
+</body>
+</html>

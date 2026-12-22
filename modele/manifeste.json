@@ -1,0 +1,166 @@
+{
+ "version": "supertonic-3-q8-1",
+ "fichiers": [
+  {
+   "nom": "texte",
+   "taille": 40268818,
+   "parts": [
+    {
+     "n": "texte.00.bin",
+     "t": 8388608,
+     "h": "68d9db6890c28b225483edf44a2396b9fccb3dda7ece4eb94774d26389956afa"
+    },
+    {
+     "n": "texte.01.bin",
+     "t": 8388608,
+     "h": "d8a7f3b2d20507a62802891babb401d74daf36e367a5f756221d8e27284412e2"
+    },
+    {
+     "n": "texte.02.bin",
+     "t": 8388608,
+     "h": "d9bfbb88e4982e0a05f686d5977e66170195b8893d8d673156d42c5d02453f7d"
+    },
+    {
+     "n": "texte.03.bin",
+     "t": 8388608,
+     "h": "c60efd3a34816b60cede8f450f0614acb9164340a1dcb1aa94c3ce2b835cba1b"
+    },
+    {
+     "n": "texte.04.bin",
+     "t": 6714386,
+     "h": "520c21e04bdbabffac45c69c94691ee175792d480a4cbb838dab6e0839edcd21"
+    }
+   ]
+  },
+  {
+   "nom": "parole",
+   "taille": 65477984,
+   "parts": [
+    {
+     "n": "parole.00.bin",
+     "t": 8388608,
+     "h": "aea7b32e8e829a788ea1f435bc718b7493ef37e8f20081fabeab2c8a364e455d"
+    },
+    {
+     "n": "parole.01.bin",
+     "t": 8388608,
+     "h": "b07b1785f6140405660e442ad2b17a22cd739ccfeb5188fe673806addb2d23f5"
+    },
+    {
+     "n": "parole.02.bin",
+     "t": 8388608,
+     "h": "cc2bda1e954f6f22542fae8004762b809c3aab4eb8fd89e69bd771dd132d5117"
+    },
+    {
+     "n": "parole.03.bin",
+     "t": 8388608,
+     "h": "fc6b1434a12c0a131a7ebdd93ade3b37d35fe39431d2b406ff5cdffb85b8ae96"
+    },
+    {
+     "n": "parole.04.bin",
+     "t": 8388608,
+     "h": "6015f35161c1cf290223eb385c54edc247378b25affb75d68914248dabb8b153"
+    },
+    {
+     "n": "parole.05.bin",
+     "t": 8388608,
+     "h": "914303faf10a88a268b2fb7a0c21d691e26a2092d15d49bae1477614effb5e2d"
+    },
+    {
+     "n": "parole.06.bin",
+     "t": 8388608,
+     "h": "a6481494820e802cbbc6dd8122d91896a8d5a20906fd3be3b5539b843609168d"
+    },
+    {
+     "n": "parole.07.bin",
+     "t": 6757728,
+     "h": "d74d6a60067c785a8930a96edca1fc8c4708567c1a250a5802171cc1a7b54be3"
+    }
+   ]
+  },
+  {
+   "nom": "onde",
+   "taille": 101435767,
+   "parts": [
+    {
+     "n": "onde.00.bin",
+     "t": 8388608,
+     "h": "410da52981215a24889b621c62113cd0439b985ea38b2bceb5c35e97d183ead8"
+    },
+    {
+     "n": "onde.01.bin",
+     "t": 8388608,
+     "h": "b014739d559784f2700e061684fab51a8d2e665cebb6f07d8feb8b19bc3bb508"
+    },
+    {
+     "n": "onde.02.bin",
+     "t": 8388608,
+     "h": "252ae577b0642087a4502e9f3030dcac3d9040359bdd995269a0422bcffe39b4"
+    },
+    {
+     "n": "onde.03.bin",
+     "t": 8388608,
+     "h": "cd8345a533a00a854c120014e00e391d95ac35ccd064b74f3159f436cb7c350e"
+    },
+    {
+     "n": "onde.04.bin",
+     "t": 8388608,
+     "h": "ee3b0fcc27b9c78671ecafaaefbc062eda2dabac77e035566d1f8016516c74cf"
+    },
+    {
+     "n": "onde.05.bin",
+     "t": 8388608,
+     "h": "07d109e73b0ec265093e2fe140e66b2f3a4729e9bd9e1f9a888a6b8606f3fc07"
+    },
+    {
+     "n": "onde.06.bin",
+     "t": 8388608,
+     "h": "b33d639dcf5ba623932e5ed0f518ad265fe12813caaebd5eb9d5d17be8aea0de"
+    },
+    {
+     "n": "onde.07.bin",
+     "t": 8388608,
+     "h": "35a686511af8b52734a861b8c77e6379a9a28e701b2faffcc9d76607b82b44b4"
+    },
+    {
+     "n": "onde.08.bin",
+     "t": 8388608,
+     "h": "791c3bc9996e54178ebd7fbf0887cd459b0a0b23c5f37d56440a544c972c6d4e"
+    },
+    {
+     "n": "onde.09.bin",
+     "t": 8388608,
+     "h": "8f50eca76b110b3681203be6030cbe40919fb0da8e28cfc4de37b57e5030ea22"
+    },
+    {
+     "n": "onde.10.bin",
+     "t": 8388608,
+     "h": "fa1321505742cac8407599ac20b05078c5727fb98b333ea7f8c72f02fed425ca"
+    },
+    {
+     "n": "onde.11.bin",
+     "t": 8388608,
+     "h": "ca334c782375da92a0163212e7a8ce0e3df564ef2d88910de0617f24740293df"
+    },
+    {
+     "n": "onde.12.bin",
+     "t": 772471,
+     "h": "50faf5a58c0953bb269d4ff5554bfc4f10740409c80d146266015a66fcbdb279"
+    }
+   ]
+  }
+ ],
+ "total": 207182569,
+ "voix": [
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5"
+ ]
+}
